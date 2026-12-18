@@ -1,0 +1,6 @@
+{
+  "name": "Ofício Térmico",
+  "description": "Catálogo online mobile-first de copos e garrafas térmicas personalizadas com gravação a laser, consultor especialista e checkout via WhatsApp.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
